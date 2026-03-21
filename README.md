@@ -11,4 +11,4 @@ Includes main classes for handling products and orders.
 ## 🚀 How to Use
 Open the project in IntelliJ IDEA and run the `Main` class.
 
-👨‍💻 Author Bo1tiara
+👨‍💻 Author HerbudiK
